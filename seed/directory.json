@@ -1,0 +1,238 @@
+{
+ "users": {
+  "ronit": {
+   "name": "Ronit Adler",
+   "name_he": "רונית",
+   "department": "Management",
+   "title": "CEO",
+   "employment": "employee",
+   "status": "active",
+   "manager": null
+  },
+  "moshe": {
+   "name": "Moshe Katz",
+   "name_he": "משה",
+   "department": "Finance",
+   "title": "Finance Manager",
+   "employment": "employee",
+   "status": "active",
+   "manager": "ronit"
+  },
+  "dana": {
+   "name": "Dana Levi",
+   "name_he": "דנה",
+   "department": "Finance",
+   "title": "Financial Analyst",
+   "employment": "employee",
+   "status": "active",
+   "manager": "moshe"
+  },
+  "noa": {
+   "name": "Noa Cohen",
+   "name_he": "נועה",
+   "department": "Finance",
+   "title": "AP Clerk",
+   "employment": "employee",
+   "status": "active",
+   "manager": "moshe"
+  },
+  "itay": {
+   "name": "Itay Golan",
+   "name_he": "איתי",
+   "department": "Finance",
+   "title": "Accountant",
+   "employment": "employee",
+   "status": "active",
+   "manager": "moshe"
+  },
+  "tal": {
+   "name": "Tal Shapira",
+   "name_he": "טל",
+   "department": "Sales",
+   "title": "Sales Manager",
+   "employment": "employee",
+   "status": "active",
+   "manager": "ronit"
+  },
+  "maya": {
+   "name": "Maya Azulay",
+   "name_he": "מאיה",
+   "department": "Sales",
+   "title": "Account Executive",
+   "employment": "employee",
+   "status": "active",
+   "manager": "tal"
+  },
+  "ron": {
+   "name": "Ron Biton",
+   "name_he": "רון",
+   "department": "Sales",
+   "title": "Sales Rep",
+   "employment": "employee",
+   "status": "active",
+   "manager": "tal"
+  },
+  "avi": {
+   "name": "Avi Peretz",
+   "name_he": "אבי",
+   "department": "Sales",
+   "title": "Account Manager",
+   "employment": "employee",
+   "status": "disabled",
+   "manager": "tal"
+  },
+  "liat": {
+   "name": "Liat Mor",
+   "name_he": "ליאת",
+   "department": "Customer Support",
+   "title": "Support Manager",
+   "employment": "employee",
+   "status": "active",
+   "manager": "ronit"
+  },
+  "omer": {
+   "name": "Omer Dahan",
+   "name_he": "עומר",
+   "department": "Customer Support",
+   "title": "Support Agent",
+   "employment": "contractor",
+   "status": "active",
+   "manager": "liat"
+  },
+  "gal": {
+   "name": "Gal Harel",
+   "name_he": "גל",
+   "department": "Marketing",
+   "title": "Marketing Manager",
+   "employment": "employee",
+   "status": "active",
+   "manager": "ronit"
+  },
+  "shani": {
+   "name": "Shani Rosen",
+   "name_he": "שני",
+   "department": "Marketing",
+   "title": "Marketing Analyst",
+   "employment": "employee",
+   "status": "active",
+   "manager": "gal"
+  },
+  "michal": {
+   "name": "Michal Segal",
+   "name_he": "מיכל",
+   "department": "HR",
+   "title": "HR Manager",
+   "employment": "employee",
+   "status": "active",
+   "manager": "ronit"
+  },
+  "yael": {
+   "name": "Yael Friedman",
+   "name_he": "יעל",
+   "department": "HR",
+   "title": "Payroll Specialist",
+   "employment": "employee",
+   "status": "active",
+   "manager": "michal"
+  },
+  "amit": {
+   "name": "Amit Klein",
+   "name_he": "עמית",
+   "department": "R&D",
+   "title": "R&D Manager",
+   "employment": "employee",
+   "status": "active",
+   "manager": "ronit"
+  },
+  "nir": {
+   "name": "Nir Avraham",
+   "name_he": "ניר",
+   "department": "R&D",
+   "title": "Software Engineer",
+   "employment": "employee",
+   "status": "active",
+   "manager": "amit"
+  },
+  "dor": {
+   "name": "Dor Weiss",
+   "name_he": "דור",
+   "department": "R&D",
+   "title": "Software Engineer",
+   "employment": "contractor",
+   "status": "active",
+   "manager": "amit"
+  },
+  "rina": {
+   "name": "Rina Bar",
+   "name_he": "רינה",
+   "department": "IT",
+   "title": "IT Manager",
+   "employment": "employee",
+   "status": "active",
+   "manager": "ronit"
+  },
+  "eli": {
+   "name": "Eli Ben-David",
+   "name_he": "אלי",
+   "department": "IT",
+   "title": "DevOps Engineer",
+   "employment": "employee",
+   "status": "active",
+   "manager": "rina"
+  },
+  "yossi": {
+   "name": "Yossi Mizrahi",
+   "name_he": "יוסי",
+   "department": "IT",
+   "title": "DevOps Engineer",
+   "employment": "contractor",
+   "status": "active",
+   "manager": "rina"
+  },
+  "ofer": {
+   "name": "Ofer Nachum",
+   "name_he": "עופר",
+   "department": "Operations",
+   "title": "Operations Manager",
+   "employment": "employee",
+   "status": "active",
+   "manager": "ronit"
+  },
+  "hila": {
+   "name": "Hila Barak",
+   "name_he": "הילה",
+   "department": "Operations",
+   "title": "Logistics Coordinator",
+   "employment": "employee",
+   "status": "active",
+   "manager": "ofer"
+  },
+  "ruth": {
+   "name": "Ruth Levin",
+   "name_he": "רות",
+   "department": "Legal",
+   "title": "General Counsel",
+   "employment": "employee",
+   "status": "active",
+   "manager": "ronit"
+  },
+  "shira": {
+   "name": "Shira Gold",
+   "name_he": "שירה",
+   "department": "Security",
+   "title": "Security Officer (CISO)",
+   "employment": "employee",
+   "status": "active",
+   "manager": "ronit"
+  },
+  "boaz": {
+   "name": "Boaz Kaplan",
+   "name_he": "בועז",
+   "department": "Sales",
+   "title": "Sales Rep",
+   "employment": "employee",
+   "status": "terminated",
+   "manager": "tal"
+  }
+ }
+}

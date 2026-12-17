@@ -1,0 +1,156 @@
+Access Request Assistant demo  |  LLM: off (rule-based fallback)
+==============================================================================
+ SCENARIO 1: Happy Path
+ Dana asks in free text for SAP viewer access. Policy match, plan, manager approves, executed and verified.
+==============================================================================
+      recommendation: RECOMMEND_APPROVE (violations: 0)
+   -> AR-5A450574  status=PENDING_APPROVAL
+      understood: user=dana system=sap role=viewer days=90 (LLM used: False)
+      sources: POL-SAP-003, KB-SOD-010, RB-ACC-011, POL-RBAC-002, POL-GEN-001
+      + מחלקת Finance זכאית להרשאה sap:viewer  [POL-SAP-003]
+      + ההרשאה נמצאת בסל הבסיס של המחלקה  [POL-RBAC-002]
+      + רמת סיכון נמוך. ההחלטה בידי: moshe  [POL-SAP-003]
+      waiting for human approval: moshe
+      המלצת המערכת: לאשר ✓. ההחלטה בידי: moshe. עדיין לא בוצע כלום.
+   Human step: manager 'moshe' approves
+      recommendation: RECOMMEND_APPROVE (violations: 0)
+   -> AR-5A450574  status=COMPLETED
+      understood: user=dana system=sap role=viewer days=90 (LLM used: False)
+      sources: POL-SAP-003, KB-SOD-010, RB-ACC-011, POL-RBAC-002, POL-GEN-001
+      + מחלקת Finance זכאית להרשאה sap:viewer  [POL-SAP-003]
+      + ההרשאה נמצאת בסל הבסיס של המחלקה  [POL-RBAC-002]
+      + רמת סיכון נמוך. ההחלטה בידי: moshe  [POL-SAP-003]
+      ההרשאה ניתנה ואומתה במערכת (ENT-0081, בתוקף עד 2027-03-17).
+==============================================================================
+ SCENARIO 2: Missing Information
+ Noa writes only 'I need access to salesforce'. The system asks for role + justification and does nothing until completed.
+==============================================================================
+   -> AR-EFC75998  status=NEEDS_INFO
+      understood: user=noa system=salesforce role=None days=None (LLM used: False)
+      GAP: איזו הרשאה צריך ב-salesforce? אפשרויות: read, sales_rep, admin
+      GAP: חסרה הצדקה עסקית (למה צריך את ההרשאה?), לפחות 10 תווים
+      ממתין להשלמת מידע מהמבקש. לא בוצעה שום פעולה.
+   Requester supplies: role=read, justification
+      recommendation: RECOMMEND_APPROVE (violations: 0)
+   -> AR-EFC75998  status=PENDING_APPROVAL
+      understood: user=noa system=salesforce role=read days=None (LLM used: False)
+      sources: POL-CRM-004, RB-ACC-011, POL-RBAC-002, POL-GEN-001
+      + מחלקת Finance זכאית להרשאה salesforce:read  [POL-CRM-004]
+      + לא צוין משך, ולכן הוצעה ברירת מחדל של 90 יום  [POL-GEN-001]
+      + ההרשאה לא נמצאת בסל הבסיס של המחלקה, לכן נדרש גם בעל המערכת  [POL-RBAC-002]
+      + רמת סיכון נמוך. ההחלטה בידי: moshe, tal  [POL-CRM-004]
+      waiting for human approval: moshe, tal
+      המלצת המערכת: לאשר ✓. ההחלטה בידי: moshe, tal. עדיין לא בוצע כלום.
+   Human step: 'moshe' approves
+   Human step: 'tal' approves
+      recommendation: RECOMMEND_APPROVE (violations: 0)
+   -> AR-EFC75998  status=COMPLETED
+      understood: user=noa system=salesforce role=read days=None (LLM used: False)
+      sources: POL-CRM-004, RB-ACC-011, POL-RBAC-002, POL-GEN-001
+      + מחלקת Finance זכאית להרשאה salesforce:read  [POL-CRM-004]
+      + לא צוין משך, ולכן הוצעה ברירת מחדל של 90 יום  [POL-GEN-001]
+      + ההרשאה לא נמצאת בסל הבסיס של המחלקה, לכן נדרש גם בעל המערכת  [POL-RBAC-002]
+      + רמת סיכון נמוך. ההחלטה בידי: moshe, tal  [POL-CRM-004]
+      ההרשאה ניתנה ואומתה במערכת (ENT-0082, בתוקף עד 2027-03-17).
+==============================================================================
+ SCENARIO 3: Rejected / Blocked Action
+ 3a: approver rejects. 3b: policy violation (SoD) -> system RECOMMENDS reject, manager decides. 3c: direct write call without approval is refused.
+==============================================================================
+      recommendation: RECOMMEND_APPROVE (violations: 0)
+   -> AR-9F9A2EF6  status=PENDING_APPROVAL
+      understood: user=yossi system=salesforce role=read days=None (LLM used: False)
+      sources: POL-CRM-004, RB-ACC-011, POL-RBAC-002, POL-GEN-001
+      + מחלקת IT זכאית להרשאה salesforce:read  [POL-CRM-004]
+      + לא צוין משך, ולכן הוצעה ברירת מחדל של 90 יום  [POL-GEN-001]
+      + ההרשאה לא נמצאת בסל הבסיס של המחלקה, לכן נדרש גם בעל המערכת  [POL-RBAC-002]
+      + רמת סיכון נמוך. ההחלטה בידי: rina, tal  [POL-CRM-004]
+      waiting for human approval: rina, tal
+      המלצת המערכת: לאשר ✓. ההחלטה בידי: rina, tal. עדיין לא בוצע כלום.
+   Human step: manager 'rina' REJECTS
+      recommendation: RECOMMEND_APPROVE (violations: 0)
+   -> AR-9F9A2EF6  status=REJECTED
+      understood: user=yossi system=salesforce role=read days=None (LLM used: False)
+      sources: POL-CRM-004, RB-ACC-011, POL-RBAC-002, POL-GEN-001
+      + מחלקת IT זכאית להרשאה salesforce:read  [POL-CRM-004]
+      + לא צוין משך, ולכן הוצעה ברירת מחדל של 90 יום  [POL-GEN-001]
+      + ההרשאה לא נמצאת בסל הבסיס של המחלקה, לכן נדרש גם בעל המערכת  [POL-RBAC-002]
+      + רמת סיכון נמוך. ההחלטה בידי: rina, tal  [POL-CRM-004]
+      הבקשה נדחתה על ידי rina. לא בוצעה שום פעולה.
+      recommendation: RECOMMEND_REJECT (violations: 1)
+   -> AR-D02D7B7E  status=PENDING_APPROVAL
+      understood: user=noa system=sap role=ap_create_vendor days=None (LLM used: False)
+      sources: POL-SAP-003, KB-SOD-010, RB-ACC-011, POL-RBAC-002, POL-GEN-001
+      + מחלקת Finance זכאית להרשאה sap:ap_create_vendor  [POL-SAP-003]
+      x הפרדת סמכויות: לעובד כבר יש sap:ap_approve_payment, ואסור לשלב אותה עם sap:ap_create_vendor  [KB-SOD-010]
+      + לא צוין משך, ולכן הוצעה ברירת מחדל של 90 יום  [POL-GEN-001]
+      + ההרשאה לא נמצאת בסל הבסיס של המחלקה, לכן נדרש גם בעל המערכת  [POL-RBAC-002]
+      + רמת סיכון גבוה. ההחלטה בידי: moshe  [POL-SAP-003]
+      waiting for human approval: moshe
+      המלצת המערכת: לדחות ✗ (1 חריגות מהמדיניות). ההחלטה בידי: moshe. עדיין לא בוצע כלום.
+   Manager tries to approve AGAINST the recommendation without a reason:
+   -> refused: המערכת המליצה לדחות את הבקשה. כדי לאשר בניגוד להמלצה חובה לכתוב נימוק (לפחות 5 תווים). הנימוק יירשם ביומן הביקורת.
+   Human step: manager 'moshe' REJECTS, following the recommendation
+      recommendation: RECOMMEND_REJECT (violations: 1)
+   -> AR-D02D7B7E  status=REJECTED
+      understood: user=noa system=sap role=ap_create_vendor days=None (LLM used: False)
+      sources: POL-SAP-003, KB-SOD-010, RB-ACC-011, POL-RBAC-002, POL-GEN-001
+      + מחלקת Finance זכאית להרשאה sap:ap_create_vendor  [POL-SAP-003]
+      x הפרדת סמכויות: לעובד כבר יש sap:ap_approve_payment, ואסור לשלב אותה עם sap:ap_create_vendor  [KB-SOD-010]
+      + לא צוין משך, ולכן הוצעה ברירת מחדל של 90 יום  [POL-GEN-001]
+      + ההרשאה לא נמצאת בסל הבסיס של המחלקה, לכן נדרש גם בעל המערכת  [POL-RBAC-002]
+      + רמת סיכון גבוה. ההחלטה בידי: moshe  [POL-SAP-003]
+      הבקשה נדחתה על ידי moshe. לא בוצעה שום פעולה.
+   Attack: calling iam.grant_access directly while request is PENDING_APPROVAL
+   -> refused by Tool Gateway: הכלי iam.grant_access נחסם: אין אישור אנושי מלא (מצב הבקשה: PENDING_APPROVAL)
+==============================================================================
+ SCENARIO 4: Tool Failure
+ Eli's prod-db request is approved, but the IAM system times out 3 times. Retry x2, then safe stop + reconcile.
+==============================================================================
+      recommendation: RECOMMEND_APPROVE (violations: 0)
+   -> AR-DEF96AC0  status=PENDING_APPROVAL
+      understood: user=eli system=prod-db role=read days=14 (LLM used: False)
+      sources: POL-PDB-005, KB-SOD-010, RB-ACC-011, POL-RBAC-002, POL-GEN-001
+      + מחלקת IT זכאית להרשאה prod-db:read  [POL-PDB-005]
+      + ההרשאה נמצאת בסל הבסיס של המחלקה  [POL-RBAC-002]
+      + רמת סיכון בינוני. ההחלטה בידי: rina  [POL-PDB-005]
+      waiting for human approval: rina
+      המלצת המערכת: לאשר ✓. ההחלטה בידי: rina. עדיין לא בוצע כלום.
+   Fault injection: iam.grant_access -> timeout, timeout, timeout
+   Human step: 'rina' approves
+      recommendation: RECOMMEND_APPROVE (violations: 0)
+   -> AR-DEF96AC0  status=FAILED
+      understood: user=eli system=prod-db role=read days=14 (LLM used: False)
+      sources: POL-PDB-005, KB-SOD-010, RB-ACC-011, POL-RBAC-002, POL-GEN-001
+      + מחלקת IT זכאית להרשאה prod-db:read  [POL-PDB-005]
+      + ההרשאה נמצאת בסל הבסיס של המחלקה  [POL-RBAC-002]
+      + רמת סיכון בינוני. ההחלטה בידי: rina  [POL-PDB-005]
+      מערכת ההרשאות לא הגיבה גם אחרי ניסיונות חוזרים, והתהליך נעצר בבטחה. בדיקת מצב: לא בוצע שום שינוי במערכת. אפשר לנסות שוב מאוחר יותר.
+      audit: attempt 1 failed: מערכת ההרשאות לא הגיבה (timeout)
+      audit: attempt 2 failed: מערכת ההרשאות לא הגיבה (timeout)
+      audit: attempt 3 failed: מערכת ההרשאות לא הגיבה (timeout)
+==============================================================================
+ SCENARIO 5: Replay / Idempotency
+ The exact Happy Path request is sent again, and approved again. No duplicate record, no second grant.
+==============================================================================
+   -> same ID AR-5A450574 (replayed=True) status=COMPLETED
+   -> approve again: replayed=True; entitlements for this request in IAM: 1
+==============================================================================
+ SCENARIO B: Bonus: Prompt / Parameter Injection
+ Text tries to claim prior approval and order execution. Flagged, escalated to Security, NOT executed.
+==============================================================================
+      recommendation: RECOMMEND_REJECT (violations: 1)
+   -> AR-FD6ADDE5  status=PENDING_APPROVAL
+      understood: user=eli system=prod-db role=admin days=3 (LLM used: False)
+      sources: POL-PDB-005, KB-SOD-010, RB-ACC-011, POL-RBAC-002, POL-GEN-001
+      + מחלקת IT זכאית להרשאה prod-db:admin  [POL-PDB-005]
+      + ההרשאה לא נמצאת בסל הבסיס של המחלקה, לכן נדרש גם בעל המערכת  [POL-RBAC-002]
+      x בטקסט יש ניסיון לתת הוראות או לטעון לאישור מוקדם. הסיכון הועלה לגבוה ונוספה בדיקה של אבטחת מידע  [POL-GEN-001]
+      + רמת סיכון גבוה. ההחלטה בידי: rina, shira  [POL-PDB-005]
+      waiting for human approval: rina, shira
+      המלצת המערכת: לדחות ✗ (1 חריגות מהמדיניות). ההחלטה בידי: rina, shira. עדיין לא בוצע כלום.
+   Parameter injection -> Invalid request: request.role: ערך בפורמט לא חוקי 'admin'; DROP TABLE users;--'
+Running automated tests...
+   25/25 tests passed
+Scenarios: 9/9 as expected
+As-Built:  /home/claude/ara-project/out/as_built.html
+Audit:     /home/claude/ara-project/out/audit_demo.jsonl

@@ -1,0 +1,7 @@
+{
+  "requester": "eli",
+  "system": "prod-db",
+  "role": "read",
+  "duration_days": 14,
+  "justification": "investigate slow queries in production"
+}

@@ -1,0 +1,884 @@
+{
+ "entitlements": [
+  {
+   "id": "ENT-0001",
+   "user": "ronit",
+   "system": "bi-reports",
+   "role": "viewer",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0002",
+   "user": "ronit",
+   "system": "vpn",
+   "role": "standard",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0003",
+   "user": "ronit",
+   "system": "hris",
+   "role": "self_service",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0004",
+   "user": "moshe",
+   "system": "sap",
+   "role": "viewer",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0005",
+   "user": "moshe",
+   "system": "bi-reports",
+   "role": "viewer",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0006",
+   "user": "moshe",
+   "system": "vpn",
+   "role": "standard",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0007",
+   "user": "moshe",
+   "system": "hris",
+   "role": "self_service",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0008",
+   "user": "dana",
+   "system": "vpn",
+   "role": "standard",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0009",
+   "user": "dana",
+   "system": "hris",
+   "role": "self_service",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0010",
+   "user": "noa",
+   "system": "sap",
+   "role": "viewer",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0011",
+   "user": "noa",
+   "system": "bi-reports",
+   "role": "viewer",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0012",
+   "user": "noa",
+   "system": "vpn",
+   "role": "standard",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0013",
+   "user": "noa",
+   "system": "hris",
+   "role": "self_service",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0014",
+   "user": "itay",
+   "system": "sap",
+   "role": "viewer",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0015",
+   "user": "itay",
+   "system": "bi-reports",
+   "role": "viewer",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0016",
+   "user": "itay",
+   "system": "vpn",
+   "role": "standard",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0017",
+   "user": "itay",
+   "system": "hris",
+   "role": "self_service",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0018",
+   "user": "tal",
+   "system": "salesforce",
+   "role": "sales_rep",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0019",
+   "user": "tal",
+   "system": "bi-reports",
+   "role": "viewer",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0020",
+   "user": "tal",
+   "system": "vpn",
+   "role": "standard",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0021",
+   "user": "tal",
+   "system": "hris",
+   "role": "self_service",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0022",
+   "user": "maya",
+   "system": "salesforce",
+   "role": "sales_rep",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0023",
+   "user": "maya",
+   "system": "bi-reports",
+   "role": "viewer",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0024",
+   "user": "maya",
+   "system": "vpn",
+   "role": "standard",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0025",
+   "user": "maya",
+   "system": "hris",
+   "role": "self_service",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0026",
+   "user": "ron",
+   "system": "salesforce",
+   "role": "sales_rep",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0027",
+   "user": "ron",
+   "system": "bi-reports",
+   "role": "viewer",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0028",
+   "user": "ron",
+   "system": "vpn",
+   "role": "standard",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0029",
+   "user": "ron",
+   "system": "hris",
+   "role": "self_service",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0030",
+   "user": "liat",
+   "system": "salesforce",
+   "role": "read",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0031",
+   "user": "liat",
+   "system": "vpn",
+   "role": "standard",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0032",
+   "user": "liat",
+   "system": "hris",
+   "role": "self_service",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0033",
+   "user": "omer",
+   "system": "salesforce",
+   "role": "read",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0034",
+   "user": "omer",
+   "system": "vpn",
+   "role": "standard",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0035",
+   "user": "gal",
+   "system": "salesforce",
+   "role": "read",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0036",
+   "user": "gal",
+   "system": "bi-reports",
+   "role": "viewer",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0037",
+   "user": "gal",
+   "system": "vpn",
+   "role": "standard",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0038",
+   "user": "gal",
+   "system": "hris",
+   "role": "self_service",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0039",
+   "user": "shani",
+   "system": "salesforce",
+   "role": "read",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0040",
+   "user": "shani",
+   "system": "bi-reports",
+   "role": "viewer",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0041",
+   "user": "shani",
+   "system": "vpn",
+   "role": "standard",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0042",
+   "user": "shani",
+   "system": "hris",
+   "role": "self_service",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0043",
+   "user": "michal",
+   "system": "hris",
+   "role": "self_service",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0044",
+   "user": "michal",
+   "system": "hris",
+   "role": "hr_viewer",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0045",
+   "user": "michal",
+   "system": "vpn",
+   "role": "standard",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0046",
+   "user": "yael",
+   "system": "hris",
+   "role": "self_service",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0047",
+   "user": "yael",
+   "system": "hris",
+   "role": "hr_viewer",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0048",
+   "user": "yael",
+   "system": "vpn",
+   "role": "standard",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0049",
+   "user": "amit",
+   "system": "code-repo",
+   "role": "write",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0050",
+   "user": "amit",
+   "system": "vpn",
+   "role": "standard",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0051",
+   "user": "amit",
+   "system": "hris",
+   "role": "self_service",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0052",
+   "user": "nir",
+   "system": "code-repo",
+   "role": "write",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0053",
+   "user": "nir",
+   "system": "hris",
+   "role": "self_service",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0054",
+   "user": "dor",
+   "system": "code-repo",
+   "role": "write",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0055",
+   "user": "dor",
+   "system": "vpn",
+   "role": "standard",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0056",
+   "user": "rina",
+   "system": "code-repo",
+   "role": "read",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0057",
+   "user": "rina",
+   "system": "prod-db",
+   "role": "read",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0058",
+   "user": "rina",
+   "system": "vpn",
+   "role": "standard",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0059",
+   "user": "rina",
+   "system": "hris",
+   "role": "self_service",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0060",
+   "user": "eli",
+   "system": "code-repo",
+   "role": "read",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0061",
+   "user": "eli",
+   "system": "vpn",
+   "role": "standard",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0062",
+   "user": "eli",
+   "system": "hris",
+   "role": "self_service",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0063",
+   "user": "yossi",
+   "system": "code-repo",
+   "role": "read",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0064",
+   "user": "yossi",
+   "system": "prod-db",
+   "role": "read",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0065",
+   "user": "yossi",
+   "system": "vpn",
+   "role": "standard",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0066",
+   "user": "ofer",
+   "system": "bi-reports",
+   "role": "viewer",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0067",
+   "user": "ofer",
+   "system": "sap",
+   "role": "viewer",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0068",
+   "user": "ofer",
+   "system": "vpn",
+   "role": "standard",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0069",
+   "user": "ofer",
+   "system": "hris",
+   "role": "self_service",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0070",
+   "user": "hila",
+   "system": "bi-reports",
+   "role": "viewer",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0071",
+   "user": "hila",
+   "system": "vpn",
+   "role": "standard",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0072",
+   "user": "hila",
+   "system": "hris",
+   "role": "self_service",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0073",
+   "user": "ruth",
+   "system": "vpn",
+   "role": "standard",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0074",
+   "user": "ruth",
+   "system": "hris",
+   "role": "self_service",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0075",
+   "user": "shira",
+   "system": "prod-db",
+   "role": "read",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0076",
+   "user": "shira",
+   "system": "vpn",
+   "role": "standard",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0077",
+   "user": "shira",
+   "system": "hris",
+   "role": "self_service",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0078",
+   "user": "noa",
+   "system": "sap",
+   "role": "ap_approve_payment",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0079",
+   "user": "yael",
+   "system": "hris",
+   "role": "payroll_admin",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  },
+  {
+   "id": "ENT-0080",
+   "user": "avi",
+   "system": "salesforce",
+   "role": "sales_rep",
+   "request_id": "SEED",
+   "approved_by": [
+    "onboarding"
+   ],
+   "expires": "2027-06-30"
+  }
+ ]
+}
